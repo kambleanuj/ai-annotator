@@ -1,0 +1,7 @@
+model,dataset,hidden_names,setting,images,map50,precision_at_0.30,recall_at_0.30,infer_ms_median,groups
+yolov8s-worldv2.pt,coco,no,"4 of 80 classes as labels, 6 groups",100,0.5848,0.424,0.546,103.8,"cake,bed,bus,baseball glove; sink,microwave,couch,cup; cell phone,sandwich,frisbee,toaster; horse,bottle,parking meter,baseball bat; clock,cow,fork,parking meter; traffic light,bowl,keyboard,toothbrush"
+yolov8s-worldv2.pt,coco,yes,"4 of 80 classes as labels, 6 groups",100,0.6214,0.561,0.546,96.0,"cake,bed,bus,baseball glove; sink,microwave,couch,cup; cell phone,sandwich,frisbee,toaster; horse,bottle,parking meter,baseball bat; clock,cow,fork,parking meter; traffic light,bowl,keyboard,toothbrush"
+yolov8s-worldv2.pt,taco,no,all classes as labels,100,0.0462,0.286,0.022,89.1,
+yolov8s-worldv2.pt,taco,yes,all classes as labels,100,0.0385,0.27,0.022,91.3,
+yolov8s-worldv2.pt,game,no,all classes as labels,88,0.0764,0.0,0.0,92.7,
+yolov8s-worldv2.pt,game,yes,all classes as labels,88,0.0112,0.0,0.0,93.4,

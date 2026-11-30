@@ -1,0 +1,21 @@
+classes: ['person', 'bus', 'tie', 'handbag', 'shoe', 'window', 'street sign']
+== yolov8s-worldv2.pt
+  bus.jpg: person 0.93, person 0.91, person 0.89, bus 0.88, person 0.65, shoe 0.43, shoe 0.37, shoe 0.32
+    masks: False
+  zidane.jpg: person 0.88, person 0.83, tie 0.70
+    masks: False
+== yolov8m-worldv2.pt
+  bus.jpg: person 0.92, person 0.91, person 0.91, bus 0.90, person 0.62, shoe 0.45, shoe 0.44, shoe 0.36, shoe 0.36, tie 0.28
+    masks: False
+  zidane.jpg: person 0.88, tie 0.86, person 0.85, tie 0.75
+    masks: False
+== yoloe-11s-seg.pt
+  bus.jpg: person 0.92, person 0.90, person 0.90, bus 0.85, person 0.55, shoe 0.28
+    masks: True
+  zidane.jpg: person 0.92, person 0.87, tie 0.60
+    masks: True
+== yoloe-26s-seg.pt
+  bus.jpg: bus 0.90, person 0.89, person 0.88, person 0.87, person 0.59
+    masks: True
+  zidane.jpg: person 0.91, person 0.84, tie 0.71
+    masks: True

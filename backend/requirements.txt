@@ -1,0 +1,18 @@
+# Runtime dependencies (pinned; verified on PyPI 2026-11-28)
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+sqlalchemy==2.1.9
+alembic==1.20.1
+psycopg[binary]==3.3.9
+python-multipart==0.0.34
+pillow==13.0.0
+numpy==2.4.6
+pycocotools==2.0.11
+pyyaml==6.0.4
+ultralytics==8.4.220
+regex==2026.11.9
+ftfy==6.3.1
+# Text tokenizer for YOLO-World / YOLOE (Ultralytics fork of OpenAI CLIP), pinned to a commit
+clip @ https://github.com/ultralytics/CLIP/archive/7ffa84b3bfa40c42ecc1c77147a855e69cb2dd40.zip

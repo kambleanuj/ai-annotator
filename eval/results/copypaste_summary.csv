@@ -1,0 +1,9 @@
+dataset,variant,copy_paste,images_train,map50,map50_95,train_min
+coco,none,0.0,50,0.6667,0.4865,6.4
+coco,outlines,0.5,50,0.6739,0.4848,2.2
+coco,rectangles,0.5,50,0.6803,0.4993,1.8
+taco,none,0.0,50,0.0222,0.0181,3.5
+taco,outlines,0.5,50,0.0163,0.0135,3.0
+taco,rectangles,0.5,50,0.0229,0.0189,1.5
+game,none,0.0,44,0.8728,0.7208,4.2
+game,rectangles,0.5,44,0.9153,0.7521,4.2

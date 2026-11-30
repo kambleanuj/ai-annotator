@@ -1,0 +1,15 @@
+[project]
+name = "annotator-backend"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+filterwarnings = [
+    # pycocotools 2.0.11 + NumPy 2: harmless deprecation inside pycocotools itself
+    "ignore:__array__ implementation doesn't accept a copy keyword:DeprecationWarning",
+    # CLIP (used by YOLO-World) loads its weights with torch.jit.load; deprecated in torch 2.15, still works
+    "ignore:`torch.jit.load` is deprecated:FutureWarning",
+]

@@ -1,0 +1,62 @@
+dataset,query,images_with_class,images,p_at_10,ap,random_precision
+coco,person,51,100,0.7,0.608,0.51
+coco,car,11,100,0.4,0.394,0.11
+coco,motorcycle,3,100,0.1,0.367,0.03
+coco,bus,3,100,0.2,0.71,0.03
+coco,train,4,100,0.4,1.0,0.04
+coco,truck,6,100,0.2,0.264,0.06
+coco,boat,3,100,0.2,0.705,0.03
+coco,traffic light,5,100,0.3,0.639,0.05
+coco,bench,3,100,0.2,0.719,0.03
+coco,bird,3,100,0.2,0.483,0.03
+coco,dog,7,100,0.4,0.58,0.07
+coco,horse,5,100,0.5,0.925,0.05
+coco,backpack,5,100,0.1,0.149,0.05
+coco,handbag,6,100,0.0,0.083,0.06
+coco,sports ball,4,100,0.2,0.238,0.04
+coco,kite,3,100,0.2,0.472,0.03
+coco,tennis racket,4,100,0.4,1.0,0.04
+coco,bottle,6,100,0.1,0.127,0.06
+coco,wine glass,3,100,0.1,0.127,0.03
+coco,cup,11,100,0.2,0.256,0.11
+coco,fork,3,100,0.2,0.464,0.03
+coco,knife,4,100,0.0,0.071,0.04
+coco,spoon,3,100,0.1,0.113,0.03
+coco,bowl,4,100,0.2,0.392,0.04
+coco,banana,3,100,0.2,0.179,0.03
+coco,pizza,3,100,0.2,0.679,0.03
+coco,chair,11,100,0.4,0.296,0.11
+coco,couch,4,100,0.2,0.262,0.04
+coco,potted plant,4,100,0.1,0.121,0.04
+coco,bed,3,100,0.3,0.917,0.03
+coco,dining table,9,100,0.2,0.291,0.09
+coco,toilet,4,100,0.4,1.0,0.04
+coco,tv,3,100,0.2,0.258,0.03
+coco,laptop,4,100,0.4,0.917,0.04
+coco,remote,4,100,0.0,0.074,0.04
+coco,cell phone,4,100,0.2,0.542,0.04
+coco,sink,5,100,0.5,0.876,0.05
+coco,refrigerator,4,100,0.4,0.95,0.04
+coco,book,6,100,0.4,0.427,0.06
+coco,clock,4,100,0.3,0.631,0.04
+taco,aluminium foil,5,100,0.1,0.295,0.05
+taco,bottle,23,100,0.5,0.414,0.23
+taco,bottle cap,18,100,0.3,0.335,0.18
+taco,can,14,100,0.6,0.5,0.14
+taco,carton,17,100,0.2,0.241,0.17
+taco,cigarette,19,100,0.4,0.401,0.19
+taco,cup,11,100,0.6,0.484,0.11
+taco,lid,6,100,0.2,0.322,0.06
+taco,other plastic,13,100,0.0,0.121,0.13
+taco,plastic bag & wrapper,38,100,0.6,0.514,0.38
+taco,plastic container,3,100,0.1,0.37,0.03
+taco,plastic utensils,3,100,0.0,0.039,0.03
+taco,pop tab,7,100,0.1,0.134,0.07
+taco,rope & strings,3,100,0.2,0.688,0.03
+taco,straw,9,100,0.2,0.188,0.09
+taco,styrofoam piece,6,100,0.3,0.204,0.06
+taco,litter,18,100,0.2,0.222,0.18
+game,missing texture,35,88,0.5,0.53,0.398
+game,stretched polygon,43,88,0.5,0.536,0.489
+game,corrupted pixels,38,88,0.5,0.525,0.432
+game,flickering stripes,44,88,0.6,0.646,0.5

@@ -1,0 +1,7 @@
+dataset,kind,pairs,min,median,max
+coco,edited copy,60,0.828,0.901,0.9583
+coco,different images,4950,0.2004,0.4659,0.8675
+taco,edited copy,60,0.8021,0.8897,0.9414
+taco,different images,4950,0.3972,0.6716,0.9108
+game,edited copy,60,0.7906,0.8912,0.9566
+game,different images,3828,0.4171,0.6665,0.9589

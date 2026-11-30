@@ -1,0 +1,784 @@
+model,dataset,category,objects,ap50,ap
+yolov8s-worldv2.pt,coco,person,252,0.81,0.5675
+yolov8s-worldv2.pt,coco,bicycle,5,0.4059,0.3059
+yolov8s-worldv2.pt,coco,car,28,0.6819,0.4582
+yolov8s-worldv2.pt,coco,motorcycle,5,0.6438,0.432
+yolov8s-worldv2.pt,coco,airplane,2,1.0,0.9505
+yolov8s-worldv2.pt,coco,bus,3,1.0,0.8158
+yolov8s-worldv2.pt,coco,train,5,1.0,0.8168
+yolov8s-worldv2.pt,coco,truck,6,0.5216,0.456
+yolov8s-worldv2.pt,coco,boat,16,0.5718,0.4199
+yolov8s-worldv2.pt,coco,traffic light,10,0.3863,0.273
+yolov8s-worldv2.pt,coco,fire hydrant,2,1.0,0.8505
+yolov8s-worldv2.pt,coco,stop sign,2,0.505,0.4545
+yolov8s-worldv2.pt,coco,parking meter,1,1.0,0.9
+yolov8s-worldv2.pt,coco,bench,5,0.8127,0.6141
+yolov8s-worldv2.pt,coco,bird,7,0.5376,0.4034
+yolov8s-worldv2.pt,coco,cat,2,0.505,0.4545
+yolov8s-worldv2.pt,coco,dog,10,0.4767,0.388
+yolov8s-worldv2.pt,coco,horse,6,1.0,0.9028
+yolov8s-worldv2.pt,coco,cow,23,0.8458,0.5414
+yolov8s-worldv2.pt,coco,bear,1,1.0,0.9
+yolov8s-worldv2.pt,coco,zebra,4,0.9505,0.8218
+yolov8s-worldv2.pt,coco,giraffe,9,0.6681,0.4687
+yolov8s-worldv2.pt,coco,backpack,7,0.0601,0.0345
+yolov8s-worldv2.pt,coco,umbrella,1,0.0,0.0
+yolov8s-worldv2.pt,coco,handbag,8,0.2698,0.1991
+yolov8s-worldv2.pt,coco,tie,2,1.0,0.603
+yolov8s-worldv2.pt,coco,suitcase,2,0.1683,0.1515
+yolov8s-worldv2.pt,coco,frisbee,3,0.4422,0.2653
+yolov8s-worldv2.pt,coco,skis,2,0.2891,0.1175
+yolov8s-worldv2.pt,coco,snowboard,1,0.0,0.0
+yolov8s-worldv2.pt,coco,sports ball,9,0.2277,0.1881
+yolov8s-worldv2.pt,coco,kite,9,0.5226,0.3597
+yolov8s-worldv2.pt,coco,baseball bat,2,0.595,0.5355
+yolov8s-worldv2.pt,coco,baseball glove,1,1.0,0.15
+yolov8s-worldv2.pt,coco,surfboard,3,0.7228,0.5832
+yolov8s-worldv2.pt,coco,tennis racket,4,0.8939,0.7816
+yolov8s-worldv2.pt,coco,bottle,7,0.532,0.4423
+yolov8s-worldv2.pt,coco,wine glass,3,0.5017,0.3504
+yolov8s-worldv2.pt,coco,cup,21,0.5835,0.4731
+yolov8s-worldv2.pt,coco,fork,4,0.1683,0.0716
+yolov8s-worldv2.pt,coco,knife,13,0.264,0.1659
+yolov8s-worldv2.pt,coco,spoon,9,0.3392,0.1538
+yolov8s-worldv2.pt,coco,bowl,7,0.5713,0.4898
+yolov8s-worldv2.pt,coco,banana,9,0.3082,0.1178
+yolov8s-worldv2.pt,coco,apple,9,0.1266,0.0963
+yolov8s-worldv2.pt,coco,sandwich,1,1.0,0.8
+yolov8s-worldv2.pt,coco,orange,1,0.02,0.016
+yolov8s-worldv2.pt,coco,pizza,15,0.3738,0.2562
+yolov8s-worldv2.pt,coco,donut,13,0.4859,0.3554
+yolov8s-worldv2.pt,coco,cake,1,1.0,0.7
+yolov8s-worldv2.pt,coco,chair,35,0.3537,0.261
+yolov8s-worldv2.pt,coco,couch,4,0.5875,0.3909
+yolov8s-worldv2.pt,coco,potted plant,6,0.7158,0.5357
+yolov8s-worldv2.pt,coco,bed,6,0.4505,0.272
+yolov8s-worldv2.pt,coco,dining table,11,0.6109,0.5251
+yolov8s-worldv2.pt,coco,toilet,5,0.802,0.703
+yolov8s-worldv2.pt,coco,tv,4,0.7906,0.4973
+yolov8s-worldv2.pt,coco,laptop,4,0.7525,0.5868
+yolov8s-worldv2.pt,coco,mouse,5,0.6322,0.2813
+yolov8s-worldv2.pt,coco,remote,11,0.2601,0.2125
+yolov8s-worldv2.pt,coco,keyboard,3,0.9158,0.6728
+yolov8s-worldv2.pt,coco,cell phone,4,0.2358,0.0507
+yolov8s-worldv2.pt,coco,microwave,3,1.0,0.8224
+yolov8s-worldv2.pt,coco,oven,2,0.2445,0.1222
+yolov8s-worldv2.pt,coco,toaster,2,1.0,0.8505
+yolov8s-worldv2.pt,coco,sink,6,0.6469,0.4045
+yolov8s-worldv2.pt,coco,refrigerator,4,1.0,0.7896
+yolov8s-worldv2.pt,coco,book,44,0.0868,0.0623
+yolov8s-worldv2.pt,coco,clock,5,0.722,0.409
+yolov8s-worldv2.pt,coco,vase,4,0.2525,0.1606
+yolov8s-worldv2.pt,coco,teddy bear,2,0.505,0.4545
+yolov8s-worldv2.pt,coco,toothbrush,1,0.125,0.0375
+yolov8s-worldv2.pt,taco,aluminium foil,7,0.0,0.0
+yolov8s-worldv2.pt,taco,battery,1,0.0769,0.0615
+yolov8s-worldv2.pt,taco,blister pack,1,0.0,0.0
+yolov8s-worldv2.pt,taco,bottle,34,0.2333,0.184
+yolov8s-worldv2.pt,taco,bottle cap,26,0.0588,0.0326
+yolov8s-worldv2.pt,taco,broken glass,1,0.0,0.0
+yolov8s-worldv2.pt,taco,can,29,0.0396,0.0396
+yolov8s-worldv2.pt,taco,carton,21,0.1837,0.164
+yolov8s-worldv2.pt,taco,cigarette,84,0.0,0.0
+yolov8s-worldv2.pt,taco,cup,12,0.041,0.0376
+yolov8s-worldv2.pt,taco,glass jar,1,0.0,0.0
+yolov8s-worldv2.pt,taco,lid,9,0.007,0.0063
+yolov8s-worldv2.pt,taco,other plastic,20,0.0,0.0
+yolov8s-worldv2.pt,taco,paper,2,0.0,0.0
+yolov8s-worldv2.pt,taco,paper bag,2,0.3333,0.3333
+yolov8s-worldv2.pt,taco,plastic bag & wrapper,60,0.0,0.0
+yolov8s-worldv2.pt,taco,plastic container,3,0.0,0.0
+yolov8s-worldv2.pt,taco,plastic utensils,3,0.0842,0.0673
+yolov8s-worldv2.pt,taco,pop tab,14,0.009,0.0012
+yolov8s-worldv2.pt,taco,rope & strings,3,0.0842,0.0168
+yolov8s-worldv2.pt,taco,scrap metal,1,0.0,0.0
+yolov8s-worldv2.pt,taco,squeezable tube,2,0.0,0.0
+yolov8s-worldv2.pt,taco,straw,14,0.0,0.0
+yolov8s-worldv2.pt,taco,styrofoam piece,8,0.0,0.0
+yolov8s-worldv2.pt,taco,litter,89,0.0028,0.0011
+yolov8m-worldv2.pt,coco,person,252,0.8326,0.5959
+yolov8m-worldv2.pt,coco,bicycle,5,0.4059,0.3059
+yolov8m-worldv2.pt,coco,car,28,0.7458,0.4907
+yolov8m-worldv2.pt,coco,motorcycle,5,0.7295,0.4414
+yolov8m-worldv2.pt,coco,airplane,2,1.0,0.9505
+yolov8m-worldv2.pt,coco,bus,3,1.0,0.7769
+yolov8m-worldv2.pt,coco,train,5,0.967,0.7086
+yolov8m-worldv2.pt,coco,truck,6,0.1894,0.1641
+yolov8m-worldv2.pt,coco,boat,16,0.6529,0.4077
+yolov8m-worldv2.pt,coco,traffic light,10,0.5347,0.4371
+yolov8m-worldv2.pt,coco,fire hydrant,2,1.0,0.7505
+yolov8m-worldv2.pt,coco,stop sign,2,0.505,0.505
+yolov8m-worldv2.pt,coco,parking meter,1,1.0,0.9
+yolov8m-worldv2.pt,coco,bench,5,0.7172,0.6813
+yolov8m-worldv2.pt,coco,bird,7,0.6898,0.4691
+yolov8m-worldv2.pt,coco,cat,2,1.0,0.9
+yolov8m-worldv2.pt,coco,dog,10,0.6931,0.476
+yolov8m-worldv2.pt,coco,horse,6,1.0,0.9611
+yolov8m-worldv2.pt,coco,cow,23,0.9095,0.622
+yolov8m-worldv2.pt,coco,bear,1,1.0,0.9
+yolov8m-worldv2.pt,coco,zebra,4,1.0,0.9175
+yolov8m-worldv2.pt,coco,giraffe,9,0.7457,0.501
+yolov8m-worldv2.pt,coco,backpack,7,0.1155,0.0739
+yolov8m-worldv2.pt,coco,umbrella,1,0.0,0.0
+yolov8m-worldv2.pt,coco,handbag,8,0.3146,0.2515
+yolov8m-worldv2.pt,coco,tie,2,1.0,0.7525
+yolov8m-worldv2.pt,coco,suitcase,2,0.6287,0.5916
+yolov8m-worldv2.pt,coco,frisbee,3,0.4286,0.2904
+yolov8m-worldv2.pt,coco,skis,2,0.604,0.1913
+yolov8m-worldv2.pt,coco,snowboard,1,0.0,0.0
+yolov8m-worldv2.pt,coco,sports ball,9,0.1914,0.1571
+yolov8m-worldv2.pt,coco,kite,9,0.5834,0.3953
+yolov8m-worldv2.pt,coco,baseball bat,2,0.548,0.4932
+yolov8m-worldv2.pt,coco,baseball glove,1,1.0,0.2059
+yolov8m-worldv2.pt,coco,surfboard,3,0.6,0.4079
+yolov8m-worldv2.pt,coco,tennis racket,4,1.0,0.9051
+yolov8m-worldv2.pt,coco,bottle,7,0.5248,0.4297
+yolov8m-worldv2.pt,coco,wine glass,3,0.6683,0.5426
+yolov8m-worldv2.pt,coco,cup,21,0.6987,0.5298
+yolov8m-worldv2.pt,coco,fork,4,0.1477,0.0553
+yolov8m-worldv2.pt,coco,knife,13,0.4047,0.1952
+yolov8m-worldv2.pt,coco,spoon,9,0.1084,0.0486
+yolov8m-worldv2.pt,coco,bowl,7,0.5795,0.4626
+yolov8m-worldv2.pt,coco,banana,9,0.2686,0.1542
+yolov8m-worldv2.pt,coco,apple,9,0.279,0.1682
+yolov8m-worldv2.pt,coco,sandwich,1,0.5,0.4
+yolov8m-worldv2.pt,coco,orange,1,0.0169,0.0136
+yolov8m-worldv2.pt,coco,pizza,15,0.4228,0.2582
+yolov8m-worldv2.pt,coco,donut,13,0.72,0.5302
+yolov8m-worldv2.pt,coco,cake,1,1.0,0.8
+yolov8m-worldv2.pt,coco,chair,35,0.4057,0.2923
+yolov8m-worldv2.pt,coco,couch,4,0.7187,0.459
+yolov8m-worldv2.pt,coco,potted plant,6,0.6411,0.3776
+yolov8m-worldv2.pt,coco,bed,6,0.6106,0.4498
+yolov8m-worldv2.pt,coco,dining table,11,0.5603,0.464
+yolov8m-worldv2.pt,coco,toilet,5,0.802,0.7624
+yolov8m-worldv2.pt,coco,tv,4,0.7525,0.504
+yolov8m-worldv2.pt,coco,laptop,4,0.7525,0.6901
+yolov8m-worldv2.pt,coco,mouse,5,0.802,0.5386
+yolov8m-worldv2.pt,coco,remote,11,0.3358,0.2054
+yolov8m-worldv2.pt,coco,keyboard,3,1.0,0.6812
+yolov8m-worldv2.pt,coco,cell phone,4,0.571,0.1889
+yolov8m-worldv2.pt,coco,microwave,3,1.0,0.8611
+yolov8m-worldv2.pt,coco,oven,2,0.6464,0.2914
+yolov8m-worldv2.pt,coco,toaster,2,1.0,0.8505
+yolov8m-worldv2.pt,coco,sink,6,0.8036,0.5551
+yolov8m-worldv2.pt,coco,refrigerator,4,1.0,0.7834
+yolov8m-worldv2.pt,coco,book,44,0.0999,0.0764
+yolov8m-worldv2.pt,coco,clock,5,0.7035,0.4774
+yolov8m-worldv2.pt,coco,vase,4,0.3564,0.2871
+yolov8m-worldv2.pt,coco,teddy bear,2,0.505,0.4545
+yolov8m-worldv2.pt,coco,toothbrush,1,1.0,0.5
+yolov8m-worldv2.pt,taco,aluminium foil,7,0.0,0.0
+yolov8m-worldv2.pt,taco,battery,1,0.0833,0.075
+yolov8m-worldv2.pt,taco,blister pack,1,0.0,0.0
+yolov8m-worldv2.pt,taco,bottle,34,0.3412,0.2729
+yolov8m-worldv2.pt,taco,bottle cap,26,0.0758,0.0504
+yolov8m-worldv2.pt,taco,broken glass,1,0.0,0.0
+yolov8m-worldv2.pt,taco,can,29,0.0198,0.0198
+yolov8m-worldv2.pt,taco,carton,21,0.1745,0.1507
+yolov8m-worldv2.pt,taco,cigarette,84,0.0198,0.0178
+yolov8m-worldv2.pt,taco,cup,12,0.297,0.2571
+yolov8m-worldv2.pt,taco,glass jar,1,0.0,0.0
+yolov8m-worldv2.pt,taco,lid,9,0.0132,0.0132
+yolov8m-worldv2.pt,taco,other plastic,20,0.0,0.0
+yolov8m-worldv2.pt,taco,paper,2,0.0,0.0
+yolov8m-worldv2.pt,taco,paper bag,2,0.2891,0.2891
+yolov8m-worldv2.pt,taco,plastic bag & wrapper,60,0.0,0.0
+yolov8m-worldv2.pt,taco,plastic container,3,0.0,0.0
+yolov8m-worldv2.pt,taco,plastic utensils,3,0.0,0.0
+yolov8m-worldv2.pt,taco,pop tab,14,0.0198,0.0099
+yolov8m-worldv2.pt,taco,rope & strings,3,0.0,0.0
+yolov8m-worldv2.pt,taco,scrap metal,1,0.0,0.0
+yolov8m-worldv2.pt,taco,squeezable tube,2,0.1262,0.1262
+yolov8m-worldv2.pt,taco,straw,14,0.0396,0.0317
+yolov8m-worldv2.pt,taco,styrofoam piece,8,0.008,0.008
+yolov8m-worldv2.pt,taco,litter,89,0.0037,0.0027
+yoloe-11s-seg.pt,coco,person,252,0.7752,0.505
+yoloe-11s-seg.pt,coco,bicycle,5,0.4059,0.2644
+yoloe-11s-seg.pt,coco,car,28,0.6301,0.4039
+yoloe-11s-seg.pt,coco,motorcycle,5,0.5515,0.3799
+yoloe-11s-seg.pt,coco,airplane,2,1.0,0.9
+yoloe-11s-seg.pt,coco,bus,3,0.3366,0.3366
+yoloe-11s-seg.pt,coco,train,5,0.967,0.661
+yoloe-11s-seg.pt,coco,truck,6,0.1002,0.0954
+yoloe-11s-seg.pt,coco,boat,16,0.476,0.347
+yoloe-11s-seg.pt,coco,traffic light,10,0.4236,0.2974
+yoloe-11s-seg.pt,coco,fire hydrant,2,1.0,0.7505
+yoloe-11s-seg.pt,coco,stop sign,2,0.505,0.4545
+yoloe-11s-seg.pt,coco,parking meter,1,0.0,0.0
+yoloe-11s-seg.pt,coco,bench,5,0.7965,0.6971
+yoloe-11s-seg.pt,coco,bird,7,0.3911,0.2688
+yoloe-11s-seg.pt,coco,cat,2,0.505,0.3535
+yoloe-11s-seg.pt,coco,dog,10,0.4767,0.4036
+yoloe-11s-seg.pt,coco,horse,6,1.0,0.8888
+yoloe-11s-seg.pt,coco,cow,23,0.8259,0.5448
+yoloe-11s-seg.pt,coco,bear,1,1.0,0.8
+yoloe-11s-seg.pt,coco,zebra,4,0.9505,0.7099
+yoloe-11s-seg.pt,coco,giraffe,9,0.5796,0.3818
+yoloe-11s-seg.pt,coco,backpack,7,0.0093,0.0019
+yoloe-11s-seg.pt,coco,umbrella,1,0.0,0.0
+yoloe-11s-seg.pt,coco,handbag,8,0.3238,0.215
+yoloe-11s-seg.pt,coco,tie,2,1.0,0.901
+yoloe-11s-seg.pt,coco,suitcase,2,0.505,0.4545
+yoloe-11s-seg.pt,coco,frisbee,3,0.3317,0.2653
+yoloe-11s-seg.pt,coco,skis,2,0.703,0.2921
+yoloe-11s-seg.pt,coco,snowboard,1,0.0,0.0
+yoloe-11s-seg.pt,coco,sports ball,9,0.1139,0.0916
+yoloe-11s-seg.pt,coco,kite,9,0.3669,0.2431
+yoloe-11s-seg.pt,coco,baseball bat,2,0.67,0.5528
+yoloe-11s-seg.pt,coco,baseball glove,1,0.0833,0.025
+yoloe-11s-seg.pt,coco,surfboard,3,1.0,0.5769
+yoloe-11s-seg.pt,coco,tennis racket,4,1.0,0.3891
+yoloe-11s-seg.pt,coco,bottle,7,0.5743,0.4455
+yoloe-11s-seg.pt,coco,wine glass,3,0.3366,0.2693
+yoloe-11s-seg.pt,coco,cup,21,0.5674,0.4134
+yoloe-11s-seg.pt,coco,fork,4,0.3812,0.1782
+yoloe-11s-seg.pt,coco,knife,13,0.2931,0.1687
+yoloe-11s-seg.pt,coco,spoon,9,0.2346,0.0726
+yoloe-11s-seg.pt,coco,bowl,7,0.4309,0.3475
+yoloe-11s-seg.pt,coco,banana,9,0.4006,0.1524
+yoloe-11s-seg.pt,coco,apple,9,0.1479,0.092
+yoloe-11s-seg.pt,coco,sandwich,1,1.0,0.8
+yoloe-11s-seg.pt,coco,orange,1,0.0,0.0
+yoloe-11s-seg.pt,coco,pizza,15,0.4245,0.2556
+yoloe-11s-seg.pt,coco,donut,13,0.4202,0.2919
+yoloe-11s-seg.pt,coco,cake,1,1.0,0.8
+yoloe-11s-seg.pt,coco,chair,35,0.3796,0.2714
+yoloe-11s-seg.pt,coco,couch,4,0.8425,0.7402
+yoloe-11s-seg.pt,coco,potted plant,6,0.9158,0.3828
+yoloe-11s-seg.pt,coco,bed,6,0.5502,0.2907
+yoloe-11s-seg.pt,coco,dining table,11,0.4736,0.3028
+yoloe-11s-seg.pt,coco,toilet,5,0.8174,0.6227
+yoloe-11s-seg.pt,coco,tv,4,0.5792,0.4322
+yoloe-11s-seg.pt,coco,laptop,4,0.7525,0.6112
+yoloe-11s-seg.pt,coco,mouse,5,0.116,0.0684
+yoloe-11s-seg.pt,coco,remote,11,0.2416,0.1889
+yoloe-11s-seg.pt,coco,keyboard,3,1.0,0.6485
+yoloe-11s-seg.pt,coco,cell phone,4,0.085,0.0554
+yoloe-11s-seg.pt,coco,microwave,3,0.9158,0.7411
+yoloe-11s-seg.pt,coco,oven,2,0.197,0.1809
+yoloe-11s-seg.pt,coco,toaster,2,1.0,0.802
+yoloe-11s-seg.pt,coco,sink,6,0.6865,0.4097
+yoloe-11s-seg.pt,coco,refrigerator,4,1.0,0.7762
+yoloe-11s-seg.pt,coco,book,44,0.1183,0.0825
+yoloe-11s-seg.pt,coco,clock,5,0.6158,0.4655
+yoloe-11s-seg.pt,coco,vase,4,0.0644,0.0579
+yoloe-11s-seg.pt,coco,teddy bear,2,0.505,0.4545
+yoloe-11s-seg.pt,coco,toothbrush,1,0.3333,0.0667
+yoloe-11s-seg.pt,taco,aluminium foil,7,0.0,0.0
+yoloe-11s-seg.pt,taco,battery,1,1.0,1.0
+yoloe-11s-seg.pt,taco,blister pack,1,0.3333,0.3
+yoloe-11s-seg.pt,taco,bottle,34,0.0435,0.0312
+yoloe-11s-seg.pt,taco,bottle cap,26,0.1794,0.1214
+yoloe-11s-seg.pt,taco,broken glass,1,0.0,0.0
+yoloe-11s-seg.pt,taco,can,29,0.0396,0.0356
+yoloe-11s-seg.pt,taco,carton,21,0.0495,0.0446
+yoloe-11s-seg.pt,taco,cigarette,84,0.0,0.0
+yoloe-11s-seg.pt,taco,cup,12,0.0891,0.0802
+yoloe-11s-seg.pt,taco,glass jar,1,0.0,0.0
+yoloe-11s-seg.pt,taco,lid,9,0.0,0.0
+yoloe-11s-seg.pt,taco,other plastic,20,0.0,0.0
+yoloe-11s-seg.pt,taco,paper,2,0.0,0.0
+yoloe-11s-seg.pt,taco,paper bag,2,0.1683,0.0842
+yoloe-11s-seg.pt,taco,plastic bag & wrapper,60,0.0783,0.0574
+yoloe-11s-seg.pt,taco,plastic container,3,0.0,0.0
+yoloe-11s-seg.pt,taco,plastic utensils,3,0.0,0.0
+yoloe-11s-seg.pt,taco,pop tab,14,0.0073,0.0023
+yoloe-11s-seg.pt,taco,rope & strings,3,0.0,0.0
+yoloe-11s-seg.pt,taco,scrap metal,1,0.0,0.0
+yoloe-11s-seg.pt,taco,squeezable tube,2,0.0421,0.0379
+yoloe-11s-seg.pt,taco,straw,14,0.0594,0.0469
+yoloe-11s-seg.pt,taco,styrofoam piece,8,0.0105,0.0074
+yoloe-11s-seg.pt,taco,litter,89,0.0011,0.0009
+yolov8s-worldv2.pt,game,missing texture,38,0.0113,0.0086
+yolov8s-worldv2.pt,game,stretched polygon,50,0.0596,0.0294
+yolov8s-worldv2.pt,game,corrupted pixels,50,0.0378,0.0244
+yolov8s-worldv2.pt,game,flickering stripes,52,0.168,0.127
+yolov8m-worldv2.pt,game,missing texture,38,0.0175,0.0163
+yolov8m-worldv2.pt,game,stretched polygon,50,0.0031,0.0026
+yolov8m-worldv2.pt,game,corrupted pixels,50,0.0037,0.0033
+yolov8m-worldv2.pt,game,flickering stripes,52,0.1139,0.1072
+yoloe-11s-seg.pt,game,missing texture,38,0.0,0.0
+yoloe-11s-seg.pt,game,stretched polygon,50,0.0553,0.0369
+yoloe-11s-seg.pt,game,corrupted pixels,50,0.0722,0.0574
+yoloe-11s-seg.pt,game,flickering stripes,52,0.2565,0.214
+yoloe-26s-seg.pt,coco,person,252,0.7874,0.5297
+yoloe-26s-seg.pt,coco,bicycle,5,0.4059,0.2238
+yoloe-26s-seg.pt,coco,car,28,0.7085,0.4553
+yoloe-26s-seg.pt,coco,motorcycle,5,0.6892,0.4766
+yoloe-26s-seg.pt,coco,airplane,2,1.0,0.9
+yoloe-26s-seg.pt,coco,bus,3,0.6634,0.6634
+yoloe-26s-seg.pt,coco,train,5,0.6416,0.4958
+yoloe-26s-seg.pt,coco,truck,6,0.3814,0.3492
+yoloe-26s-seg.pt,coco,boat,16,0.5392,0.2993
+yoloe-26s-seg.pt,coco,traffic light,10,0.3456,0.2183
+yoloe-26s-seg.pt,coco,fire hydrant,2,1.0,0.701
+yoloe-26s-seg.pt,coco,stop sign,2,0.505,0.404
+yoloe-26s-seg.pt,coco,parking meter,1,0.0,0.0
+yoloe-26s-seg.pt,coco,bench,5,0.7072,0.5728
+yoloe-26s-seg.pt,coco,bird,7,0.2871,0.2371
+yoloe-26s-seg.pt,coco,cat,2,1.0,0.801
+yoloe-26s-seg.pt,coco,dog,10,0.505,0.4205
+yoloe-26s-seg.pt,coco,horse,6,1.0,0.9112
+yoloe-26s-seg.pt,coco,cow,23,0.9142,0.5927
+yoloe-26s-seg.pt,coco,bear,1,1.0,0.8
+yoloe-26s-seg.pt,coco,zebra,4,1.0,0.8752
+yoloe-26s-seg.pt,coco,giraffe,9,0.6675,0.4251
+yoloe-26s-seg.pt,coco,backpack,7,0.1075,0.0557
+yoloe-26s-seg.pt,coco,umbrella,1,0.1111,0.0444
+yoloe-26s-seg.pt,coco,handbag,8,0.2985,0.2146
+yoloe-26s-seg.pt,coco,tie,2,1.0,0.8515
+yoloe-26s-seg.pt,coco,suitcase,2,0.835,0.7515
+yoloe-26s-seg.pt,coco,frisbee,3,0.4422,0.3264
+yoloe-26s-seg.pt,coco,skis,2,0.505,0.202
+yoloe-26s-seg.pt,coco,snowboard,1,0.0,0.0
+yoloe-26s-seg.pt,coco,sports ball,9,0.0905,0.0651
+yoloe-26s-seg.pt,coco,kite,9,0.5572,0.3912
+yoloe-26s-seg.pt,coco,baseball bat,2,0.703,0.6428
+yoloe-26s-seg.pt,coco,baseball glove,1,1.0,0.1308
+yoloe-26s-seg.pt,coco,surfboard,3,0.9158,0.599
+yoloe-26s-seg.pt,coco,tennis racket,4,1.0,0.3461
+yoloe-26s-seg.pt,coco,bottle,7,0.5446,0.4129
+yoloe-26s-seg.pt,coco,wine glass,3,0.4673,0.3291
+yoloe-26s-seg.pt,coco,cup,21,0.5914,0.4244
+yoloe-26s-seg.pt,coco,fork,4,0.0891,0.0436
+yoloe-26s-seg.pt,coco,knife,13,0.1844,0.1139
+yoloe-26s-seg.pt,coco,spoon,9,0.2582,0.0937
+yoloe-26s-seg.pt,coco,bowl,7,0.6898,0.5718
+yoloe-26s-seg.pt,coco,banana,9,0.352,0.2476
+yoloe-26s-seg.pt,coco,apple,9,0.146,0.0941
+yoloe-26s-seg.pt,coco,sandwich,1,1.0,0.9
+yoloe-26s-seg.pt,coco,orange,1,0.0108,0.0022
+yoloe-26s-seg.pt,coco,pizza,15,0.4114,0.3008
+yoloe-26s-seg.pt,coco,donut,13,0.609,0.4183
+yoloe-26s-seg.pt,coco,cake,1,0.5,0.4
+yoloe-26s-seg.pt,coco,chair,35,0.3174,0.2133
+yoloe-26s-seg.pt,coco,couch,4,0.7635,0.5
+yoloe-26s-seg.pt,coco,potted plant,6,0.6123,0.3122
+yoloe-26s-seg.pt,coco,bed,6,0.5534,0.2363
+yoloe-26s-seg.pt,coco,dining table,11,0.4042,0.2663
+yoloe-26s-seg.pt,coco,toilet,5,0.4248,0.3352
+yoloe-26s-seg.pt,coco,tv,4,0.5978,0.3933
+yoloe-26s-seg.pt,coco,laptop,4,0.5792,0.4767
+yoloe-26s-seg.pt,coco,mouse,5,0.604,0.3498
+yoloe-26s-seg.pt,coco,remote,11,0.276,0.202
+yoloe-26s-seg.pt,coco,keyboard,3,1.0,0.698
+yoloe-26s-seg.pt,coco,cell phone,4,0.0048,0.001
+yoloe-26s-seg.pt,coco,microwave,3,0.6634,0.5475
+yoloe-26s-seg.pt,coco,oven,2,0.3098,0.1407
+yoloe-26s-seg.pt,coco,toaster,2,0.835,0.6195
+yoloe-26s-seg.pt,coco,sink,6,0.5168,0.3691
+yoloe-26s-seg.pt,coco,refrigerator,4,1.0,0.8338
+yoloe-26s-seg.pt,coco,book,44,0.0899,0.0636
+yoloe-26s-seg.pt,coco,clock,5,0.8401,0.6687
+yoloe-26s-seg.pt,coco,vase,4,0.1287,0.103
+yoloe-26s-seg.pt,coco,teddy bear,2,0.505,0.4545
+yoloe-26s-seg.pt,coco,toothbrush,1,0.0,0.0
+yoloe-26s-seg.pt,taco,aluminium foil,7,0.0,0.0
+yoloe-26s-seg.pt,taco,battery,1,0.0,0.0
+yoloe-26s-seg.pt,taco,blister pack,1,0.5,0.45
+yoloe-26s-seg.pt,taco,bottle,34,0.1795,0.1388
+yoloe-26s-seg.pt,taco,bottle cap,26,0.0396,0.0248
+yoloe-26s-seg.pt,taco,broken glass,1,0.0,0.0
+yoloe-26s-seg.pt,taco,can,29,0.0,0.0
+yoloe-26s-seg.pt,taco,carton,21,0.0495,0.0396
+yoloe-26s-seg.pt,taco,cigarette,84,0.0,0.0
+yoloe-26s-seg.pt,taco,cup,12,0.0891,0.0802
+yoloe-26s-seg.pt,taco,glass jar,1,0.0,0.0
+yoloe-26s-seg.pt,taco,lid,9,0.0,0.0
+yoloe-26s-seg.pt,taco,other plastic,20,0.0,0.0
+yoloe-26s-seg.pt,taco,paper,2,0.0,0.0
+yoloe-26s-seg.pt,taco,paper bag,2,0.0,0.0
+yoloe-26s-seg.pt,taco,plastic bag & wrapper,60,0.0883,0.0676
+yoloe-26s-seg.pt,taco,plastic container,3,0.0,0.0
+yoloe-26s-seg.pt,taco,plastic utensils,3,0.0,0.0
+yoloe-26s-seg.pt,taco,pop tab,14,0.0017,0.0007
+yoloe-26s-seg.pt,taco,rope & strings,3,0.0421,0.0252
+yoloe-26s-seg.pt,taco,scrap metal,1,0.0,0.0
+yoloe-26s-seg.pt,taco,squeezable tube,2,0.505,0.4545
+yoloe-26s-seg.pt,taco,straw,14,0.0,0.0
+yoloe-26s-seg.pt,taco,styrofoam piece,8,0.1613,0.1546
+yoloe-26s-seg.pt,taco,litter,89,0.0,0.0
+yoloe-26s-seg.pt,game,missing texture,38,0.0,0.0
+yoloe-26s-seg.pt,game,stretched polygon,50,0.0196,0.0116
+yoloe-26s-seg.pt,game,corrupted pixels,50,0.2269,0.214
+yoloe-26s-seg.pt,game,flickering stripes,52,0.0332,0.0291
+yolov8s-worldv2.pt:half,coco,person,106,0.839,0.5784
+yolov8s-worldv2.pt:half,coco,bicycle,4,0.2574,0.1545
+yolov8s-worldv2.pt:half,coco,car,10,0.8324,0.5501
+yolov8s-worldv2.pt:half,coco,airplane,1,1.0,1.0
+yolov8s-worldv2.pt:half,coco,bus,1,1.0,1.0
+yolov8s-worldv2.pt:half,coco,train,1,1.0,0.8
+yolov8s-worldv2.pt:half,coco,truck,4,0.505,0.4554
+yolov8s-worldv2.pt:half,coco,boat,11,0.3253,0.2253
+yolov8s-worldv2.pt:half,coco,traffic light,4,0.7731,0.5181
+yolov8s-worldv2.pt:half,coco,fire hydrant,1,1.0,0.8
+yolov8s-worldv2.pt:half,coco,parking meter,1,1.0,0.9
+yolov8s-worldv2.pt:half,coco,bench,2,1.0,0.9252
+yolov8s-worldv2.pt:half,coco,bird,5,0.5743,0.4369
+yolov8s-worldv2.pt:half,coco,cat,2,0.505,0.4545
+yolov8s-worldv2.pt:half,coco,dog,6,0.0561,0.0561
+yolov8s-worldv2.pt:half,coco,horse,4,1.0,0.9
+yolov8s-worldv2.pt:half,coco,cow,10,0.982,0.7484
+yolov8s-worldv2.pt:half,coco,bear,1,1.0,0.9
+yolov8s-worldv2.pt:half,coco,zebra,3,1.0,0.9337
+yolov8s-worldv2.pt:half,coco,backpack,3,0.1122,0.0898
+yolov8s-worldv2.pt:half,coco,handbag,1,1.0,0.8
+yolov8s-worldv2.pt:half,coco,tie,2,1.0,0.603
+yolov8s-worldv2.pt:half,coco,frisbee,3,0.6634,0.398
+yolov8s-worldv2.pt:half,coco,skis,2,0.2937,0.1196
+yolov8s-worldv2.pt:half,coco,snowboard,1,0.0,0.0
+yolov8s-worldv2.pt:half,coco,sports ball,3,0.6634,0.5475
+yolov8s-worldv2.pt:half,coco,kite,4,0.4899,0.3712
+yolov8s-worldv2.pt:half,coco,baseball bat,2,0.615,0.5535
+yolov8s-worldv2.pt:half,coco,baseball glove,1,1.0,0.1556
+yolov8s-worldv2.pt:half,coco,surfboard,2,1.0,0.9
+yolov8s-worldv2.pt:half,coco,tennis racket,1,1.0,1.0
+yolov8s-worldv2.pt:half,coco,bottle,5,0.5394,0.4915
+yolov8s-worldv2.pt:half,coco,wine glass,3,0.5395,0.363
+yolov8s-worldv2.pt:half,coco,cup,15,0.5994,0.4708
+yolov8s-worldv2.pt:half,coco,fork,3,0.0842,0.0337
+yolov8s-worldv2.pt:half,coco,knife,13,0.285,0.1782
+yolov8s-worldv2.pt:half,coco,spoon,9,0.3775,0.1664
+yolov8s-worldv2.pt:half,coco,bowl,7,0.6141,0.5208
+yolov8s-worldv2.pt:half,coco,banana,1,1.0,0.2
+yolov8s-worldv2.pt:half,coco,orange,1,0.0,0.0
+yolov8s-worldv2.pt:half,coco,pizza,14,0.315,0.1937
+yolov8s-worldv2.pt:half,coco,cake,1,1.0,0.7
+yolov8s-worldv2.pt:half,coco,chair,16,0.3716,0.2373
+yolov8s-worldv2.pt:half,coco,couch,3,0.5854,0.4243
+yolov8s-worldv2.pt:half,coco,potted plant,4,0.5462,0.4332
+yolov8s-worldv2.pt:half,coco,bed,3,0.4455,0.2898
+yolov8s-worldv2.pt:half,coco,dining table,8,0.505,0.4416
+yolov8s-worldv2.pt:half,coco,toilet,1,1.0,1.0
+yolov8s-worldv2.pt:half,coco,tv,1,1.0,0.8
+yolov8s-worldv2.pt:half,coco,laptop,2,0.505,0.505
+yolov8s-worldv2.pt:half,coco,mouse,1,1.0,0.8
+yolov8s-worldv2.pt:half,coco,remote,7,0.1881,0.1644
+yolov8s-worldv2.pt:half,coco,cell phone,2,0.101,0.0808
+yolov8s-worldv2.pt:half,coco,oven,2,0.3762,0.1881
+yolov8s-worldv2.pt:half,coco,toaster,1,1.0,0.8
+yolov8s-worldv2.pt:half,coco,sink,3,0.9158,0.6421
+yolov8s-worldv2.pt:half,coco,refrigerator,3,1.0,0.8
+yolov8s-worldv2.pt:half,coco,book,30,0.0925,0.0638
+yolov8s-worldv2.pt:half,coco,clock,4,0.7242,0.5874
+yolov8s-worldv2.pt:half,coco,vase,2,0.6667,0.4343
+yolov8s-worldv2.pt:half,taco,aluminium foil,3,0.0,0.0
+yolov8s-worldv2.pt:half,taco,bottle,10,0.2939,0.2636
+yolov8s-worldv2.pt:half,taco,bottle cap,8,0.0644,0.0644
+yolov8s-worldv2.pt:half,taco,broken glass,1,0.0,0.0
+yolov8s-worldv2.pt:half,taco,can,8,0.1287,0.1287
+yolov8s-worldv2.pt:half,taco,carton,11,0.2207,0.1964
+yolov8s-worldv2.pt:half,taco,cigarette,46,0.0,0.0
+yolov8s-worldv2.pt:half,taco,cup,8,0.0215,0.015
+yolov8s-worldv2.pt:half,taco,lid,4,0.0,0.0
+yolov8s-worldv2.pt:half,taco,other plastic,11,0.0,0.0
+yolov8s-worldv2.pt:half,taco,paper bag,1,1.0,1.0
+yolov8s-worldv2.pt:half,taco,plastic bag & wrapper,28,0.0,0.0
+yolov8s-worldv2.pt:half,taco,plastic container,1,0.0,0.0
+yolov8s-worldv2.pt:half,taco,plastic utensils,1,0.5,0.4
+yolov8s-worldv2.pt:half,taco,pop tab,4,0.0215,0.0021
+yolov8s-worldv2.pt:half,taco,scrap metal,1,0.0,0.0
+yolov8s-worldv2.pt:half,taco,straw,3,0.0,0.0
+yolov8s-worldv2.pt:half,taco,styrofoam piece,5,0.0,0.0
+yolov8s-worldv2.pt:half,taco,litter,20,0.0,0.0
+yolov8s-worldv2.pt:half,game,missing texture,19,0.0257,0.02
+yolov8s-worldv2.pt:half,game,stretched polygon,18,0.0401,0.0252
+yolov8s-worldv2.pt:half,game,corrupted pixels,30,0.0623,0.0423
+yolov8s-worldv2.pt:half,game,flickering stripes,25,0.2369,0.1821
+yoloe-26s-seg.pt:examples,coco,person,106,0.7311,0.5421
+yoloe-26s-seg.pt:examples,coco,bicycle,4,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,car,10,0.7087,0.4679
+yoloe-26s-seg.pt:examples,coco,airplane,1,1.0,0.9
+yoloe-26s-seg.pt:examples,coco,bus,1,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,train,1,0.5,0.4
+yoloe-26s-seg.pt:examples,coco,truck,4,0.2574,0.2574
+yoloe-26s-seg.pt:examples,coco,boat,11,0.2166,0.1039
+yoloe-26s-seg.pt:examples,coco,traffic light,4,0.6837,0.4208
+yoloe-26s-seg.pt:examples,coco,fire hydrant,1,1.0,0.6
+yoloe-26s-seg.pt:examples,coco,parking meter,1,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,bench,2,1.0,0.9505
+yoloe-26s-seg.pt:examples,coco,bird,5,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,cat,2,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,dog,6,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,horse,4,1.0,0.901
+yoloe-26s-seg.pt:examples,coco,cow,10,0.6304,0.3961
+yoloe-26s-seg.pt:examples,coco,bear,1,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,zebra,3,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,backpack,3,0.0116,0.0081
+yoloe-26s-seg.pt:examples,coco,handbag,1,1.0,0.7
+yoloe-26s-seg.pt:examples,coco,tie,2,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,frisbee,3,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,skis,2,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,snowboard,1,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,sports ball,3,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,kite,4,0.2787,0.1926
+yoloe-26s-seg.pt:examples,coco,baseball bat,2,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,baseball glove,1,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,surfboard,2,0.505,0.3535
+yoloe-26s-seg.pt:examples,coco,tennis racket,1,1.0,0.1833
+yoloe-26s-seg.pt:examples,coco,bottle,5,0.0208,0.0208
+yoloe-26s-seg.pt:examples,coco,wine glass,3,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,cup,15,0.6612,0.5103
+yoloe-26s-seg.pt:examples,coco,fork,3,0.0421,0.0252
+yoloe-26s-seg.pt:examples,coco,knife,13,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,spoon,9,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,bowl,7,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,banana,1,1.0,0.2
+yoloe-26s-seg.pt:examples,coco,orange,1,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,pizza,14,0.0424,0.0138
+yoloe-26s-seg.pt:examples,coco,cake,1,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,chair,16,0.0545,0.0424
+yoloe-26s-seg.pt:examples,coco,couch,3,0.7347,0.4969
+yoloe-26s-seg.pt:examples,coco,potted plant,4,0.5285,0.4065
+yoloe-26s-seg.pt:examples,coco,bed,3,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,dining table,8,0.2348,0.148
+yoloe-26s-seg.pt:examples,coco,toilet,1,0.3333,0.3
+yoloe-26s-seg.pt:examples,coco,tv,1,1.0,0.7
+yoloe-26s-seg.pt:examples,coco,laptop,2,0.505,0.4545
+yoloe-26s-seg.pt:examples,coco,mouse,1,0.04,0.02
+yoloe-26s-seg.pt:examples,coco,remote,7,0.0616,0.0382
+yoloe-26s-seg.pt:examples,coco,cell phone,2,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,oven,2,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,toaster,1,0.0,0.0
+yoloe-26s-seg.pt:examples,coco,sink,3,0.0442,0.03
+yoloe-26s-seg.pt:examples,coco,refrigerator,3,1.0,0.8891
+yoloe-26s-seg.pt:examples,coco,book,30,0.0976,0.0373
+yoloe-26s-seg.pt:examples,coco,clock,4,0.505,0.4802
+yoloe-26s-seg.pt:examples,coco,vase,2,0.0,0.0
+yoloe-26s-seg.pt:examples,taco,aluminium foil,3,0.0,0.0
+yoloe-26s-seg.pt:examples,taco,bottle,10,0.0,0.0
+yoloe-26s-seg.pt:examples,taco,bottle cap,8,0.3896,0.2488
+yoloe-26s-seg.pt:examples,taco,broken glass,1,0.0,0.0
+yoloe-26s-seg.pt:examples,taco,can,8,0.1287,0.1158
+yoloe-26s-seg.pt:examples,taco,carton,11,0.099,0.099
+yoloe-26s-seg.pt:examples,taco,cigarette,46,0.0,0.0
+yoloe-26s-seg.pt:examples,taco,cup,8,0.0,0.0
+yoloe-26s-seg.pt:examples,taco,lid,4,0.0,0.0
+yoloe-26s-seg.pt:examples,taco,other plastic,11,0.0045,0.0036
+yoloe-26s-seg.pt:examples,taco,paper bag,1,0.0,0.0
+yoloe-26s-seg.pt:examples,taco,plastic bag & wrapper,28,0.0135,0.0105
+yoloe-26s-seg.pt:examples,taco,plastic container,1,0.3333,0.3333
+yoloe-26s-seg.pt:examples,taco,plastic utensils,1,0.25,0.225
+yoloe-26s-seg.pt:examples,taco,pop tab,4,0.0,0.0
+yoloe-26s-seg.pt:examples,taco,scrap metal,1,0.0,0.0
+yoloe-26s-seg.pt:examples,taco,straw,3,0.0,0.0
+yoloe-26s-seg.pt:examples,taco,styrofoam piece,5,0.0,0.0
+yoloe-26s-seg.pt:examples,taco,litter,20,0.0149,0.0134
+yoloe-26s-seg.pt:examples,game,missing texture,19,0.5636,0.4519
+yoloe-26s-seg.pt:examples,game,stretched polygon,18,0.5482,0.3892
+yoloe-26s-seg.pt:examples,game,corrupted pixels,30,0.7856,0.7047
+yoloe-26s-seg.pt:examples,game,flickering stripes,25,0.8243,0.7342
+yolov8s-worldv2.pt:tiles,coco,person,252,0.823,0.5757
+yolov8s-worldv2.pt:tiles,coco,bicycle,5,0.3399,0.2455
+yolov8s-worldv2.pt:tiles,coco,car,28,0.6944,0.4836
+yolov8s-worldv2.pt:tiles,coco,motorcycle,5,0.4895,0.2715
+yolov8s-worldv2.pt:tiles,coco,airplane,2,1.0,0.9505
+yolov8s-worldv2.pt:tiles,coco,bus,3,0.6634,0.499
+yolov8s-worldv2.pt:tiles,coco,train,5,1.0,0.8168
+yolov8s-worldv2.pt:tiles,coco,truck,6,0.2805,0.2581
+yolov8s-worldv2.pt:tiles,coco,boat,16,0.5928,0.3919
+yolov8s-worldv2.pt:tiles,coco,traffic light,10,0.4212,0.2823
+yolov8s-worldv2.pt:tiles,coco,fire hydrant,2,1.0,0.801
+yolov8s-worldv2.pt:tiles,coco,stop sign,2,0.505,0.4545
+yolov8s-worldv2.pt:tiles,coco,parking meter,1,1.0,0.9
+yolov8s-worldv2.pt:tiles,coco,bench,5,0.7301,0.5955
+yolov8s-worldv2.pt:tiles,coco,bird,7,0.7222,0.521
+yolov8s-worldv2.pt:tiles,coco,cat,2,0.505,0.4545
+yolov8s-worldv2.pt:tiles,coco,dog,10,0.4767,0.3986
+yolov8s-worldv2.pt:tiles,coco,horse,6,1.0,0.9028
+yolov8s-worldv2.pt:tiles,coco,cow,23,0.8408,0.5815
+yolov8s-worldv2.pt:tiles,coco,bear,1,1.0,0.9
+yolov8s-worldv2.pt:tiles,coco,zebra,4,1.0,0.8762
+yolov8s-worldv2.pt:tiles,coco,giraffe,9,0.7582,0.5267
+yolov8s-worldv2.pt:tiles,coco,backpack,7,0.1651,0.1233
+yolov8s-worldv2.pt:tiles,coco,umbrella,1,0.0,0.0
+yolov8s-worldv2.pt:tiles,coco,handbag,8,0.2356,0.1741
+yolov8s-worldv2.pt:tiles,coco,tie,2,1.0,0.603
+yolov8s-worldv2.pt:tiles,coco,suitcase,2,0.1683,0.1515
+yolov8s-worldv2.pt:tiles,coco,frisbee,3,0.5,0.3
+yolov8s-worldv2.pt:tiles,coco,skis,2,0.5757,0.1187
+yolov8s-worldv2.pt:tiles,coco,snowboard,1,0.0,0.0
+yolov8s-worldv2.pt:tiles,coco,sports ball,9,0.2931,0.2507
+yolov8s-worldv2.pt:tiles,coco,kite,9,0.4455,0.2898
+yolov8s-worldv2.pt:tiles,coco,baseball bat,2,0.3075,0.2767
+yolov8s-worldv2.pt:tiles,coco,baseball glove,1,1.0,0.1278
+yolov8s-worldv2.pt:tiles,coco,surfboard,3,0.8076,0.6365
+yolov8s-worldv2.pt:tiles,coco,tennis racket,4,1.0,0.9337
+yolov8s-worldv2.pt:tiles,coco,bottle,7,0.492,0.4011
+yolov8s-worldv2.pt:tiles,coco,wine glass,3,0.6982,0.5956
+yolov8s-worldv2.pt:tiles,coco,cup,21,0.5638,0.4569
+yolov8s-worldv2.pt:tiles,coco,fork,4,0.101,0.043
+yolov8s-worldv2.pt:tiles,coco,knife,13,0.2292,0.1497
+yolov8s-worldv2.pt:tiles,coco,spoon,9,0.3553,0.2151
+yolov8s-worldv2.pt:tiles,coco,bowl,7,0.6066,0.4839
+yolov8s-worldv2.pt:tiles,coco,banana,9,0.3296,0.1564
+yolov8s-worldv2.pt:tiles,coco,apple,9,0.1356,0.0991
+yolov8s-worldv2.pt:tiles,coco,sandwich,1,1.0,0.8
+yolov8s-worldv2.pt:tiles,coco,orange,1,0.0,0.0
+yolov8s-worldv2.pt:tiles,coco,pizza,15,0.648,0.3572
+yolov8s-worldv2.pt:tiles,coco,donut,13,0.4062,0.295
+yolov8s-worldv2.pt:tiles,coco,cake,1,1.0,0.7
+yolov8s-worldv2.pt:tiles,coco,chair,35,0.3342,0.2578
+yolov8s-worldv2.pt:tiles,coco,couch,4,0.3145,0.263
+yolov8s-worldv2.pt:tiles,coco,potted plant,6,0.5914,0.4509
+yolov8s-worldv2.pt:tiles,coco,bed,6,0.4527,0.3004
+yolov8s-worldv2.pt:tiles,coco,dining table,11,0.3006,0.2395
+yolov8s-worldv2.pt:tiles,coco,toilet,5,0.541,0.4734
+yolov8s-worldv2.pt:tiles,coco,tv,4,0.7825,0.5119
+yolov8s-worldv2.pt:tiles,coco,laptop,4,0.5403,0.4709
+yolov8s-worldv2.pt:tiles,coco,mouse,5,0.802,0.4775
+yolov8s-worldv2.pt:tiles,coco,remote,11,0.5758,0.4153
+yolov8s-worldv2.pt:tiles,coco,keyboard,3,0.8653,0.6745
+yolov8s-worldv2.pt:tiles,coco,cell phone,4,0.298,0.1101
+yolov8s-worldv2.pt:tiles,coco,microwave,3,0.6634,0.5307
+yolov8s-worldv2.pt:tiles,coco,oven,2,0.3144,0.1572
+yolov8s-worldv2.pt:tiles,coco,toaster,2,1.0,0.8505
+yolov8s-worldv2.pt:tiles,coco,sink,6,0.4799,0.2944
+yolov8s-worldv2.pt:tiles,coco,refrigerator,4,0.9505,0.7459
+yolov8s-worldv2.pt:tiles,coco,book,44,0.0482,0.0346
+yolov8s-worldv2.pt:tiles,coco,clock,5,0.846,0.5392
+yolov8s-worldv2.pt:tiles,coco,vase,4,0.3124,0.2849
+yolov8s-worldv2.pt:tiles,coco,teddy bear,2,0.505,0.4545
+yolov8s-worldv2.pt:tiles,coco,toothbrush,1,0.0769,0.0231
+yolov8s-worldv2.pt:tiles,taco,aluminium foil,7,0.0,0.0
+yolov8s-worldv2.pt:tiles,taco,battery,1,0.3333,0.3
+yolov8s-worldv2.pt:tiles,taco,blister pack,1,0.0,0.0
+yolov8s-worldv2.pt:tiles,taco,bottle,34,0.2253,0.1754
+yolov8s-worldv2.pt:tiles,taco,bottle cap,26,0.0746,0.0388
+yolov8s-worldv2.pt:tiles,taco,broken glass,1,0.0,0.0
+yolov8s-worldv2.pt:tiles,taco,can,29,0.0446,0.0406
+yolov8s-worldv2.pt:tiles,taco,carton,21,0.1418,0.125
+yolov8s-worldv2.pt:tiles,taco,cigarette,84,0.0115,0.0074
+yolov8s-worldv2.pt:tiles,taco,cup,12,0.0292,0.0249
+yolov8s-worldv2.pt:tiles,taco,glass jar,1,0.0,0.0
+yolov8s-worldv2.pt:tiles,taco,lid,9,0.0527,0.0495
+yolov8s-worldv2.pt:tiles,taco,other plastic,20,0.0,0.0
+yolov8s-worldv2.pt:tiles,taco,paper,2,0.0,0.0
+yolov8s-worldv2.pt:tiles,taco,paper bag,2,0.3762,0.3449
+yolov8s-worldv2.pt:tiles,taco,plastic bag & wrapper,60,0.0,0.0
+yolov8s-worldv2.pt:tiles,taco,plastic container,3,0.0,0.0
+yolov8s-worldv2.pt:tiles,taco,plastic utensils,3,0.1658,0.1369
+yolov8s-worldv2.pt:tiles,taco,pop tab,14,0.0147,0.0034
+yolov8s-worldv2.pt:tiles,taco,rope & strings,3,0.0224,0.0045
+yolov8s-worldv2.pt:tiles,taco,scrap metal,1,0.0,0.0
+yolov8s-worldv2.pt:tiles,taco,squeezable tube,2,0.0,0.0
+yolov8s-worldv2.pt:tiles,taco,straw,14,0.0,0.0
+yolov8s-worldv2.pt:tiles,taco,styrofoam piece,8,0.0,0.0
+yolov8s-worldv2.pt:tiles,taco,litter,89,0.0077,0.0046
+yolov8s-worldv2.pt:tiles,game,missing texture,38,0.0144,0.0112
+yolov8s-worldv2.pt:tiles,game,stretched polygon,50,0.0647,0.0354
+yolov8s-worldv2.pt:tiles,game,corrupted pixels,50,0.0236,0.0161
+yolov8s-worldv2.pt:tiles,game,flickering stripes,52,0.1405,0.1084
+yolov8s-worldv2.pt:syn,taco,aluminium foil,7,0.0,0.0
+yolov8s-worldv2.pt:syn,taco,battery,1,0.1429,0.1143
+yolov8s-worldv2.pt:syn,taco,blister pack,1,0.0,0.0
+yolov8s-worldv2.pt:syn,taco,bottle,34,0.2496,0.1943
+yolov8s-worldv2.pt:syn,taco,bottle cap,26,0.0635,0.025
+yolov8s-worldv2.pt:syn,taco,broken glass,1,0.0,0.0
+yolov8s-worldv2.pt:syn,taco,can,29,0.3324,0.2967
+yolov8s-worldv2.pt:syn,taco,carton,21,0.1504,0.138
+yolov8s-worldv2.pt:syn,taco,cigarette,84,0.0,0.0
+yolov8s-worldv2.pt:syn,taco,cup,12,0.1585,0.1168
+yolov8s-worldv2.pt:syn,taco,glass jar,1,0.0,0.0
+yolov8s-worldv2.pt:syn,taco,lid,9,0.0046,0.0041
+yolov8s-worldv2.pt:syn,taco,other plastic,20,0.0,0.0
+yolov8s-worldv2.pt:syn,taco,paper,2,0.0,0.0
+yolov8s-worldv2.pt:syn,taco,paper bag,2,0.3333,0.3333
+yolov8s-worldv2.pt:syn,taco,plastic bag & wrapper,60,0.0,0.0
+yolov8s-worldv2.pt:syn,taco,plastic container,3,0.0,0.0
+yolov8s-worldv2.pt:syn,taco,plastic utensils,3,0.2252,0.1257
+yolov8s-worldv2.pt:syn,taco,pop tab,14,0.0,0.0
+yolov8s-worldv2.pt:syn,taco,rope & strings,3,0.0374,0.0037
+yolov8s-worldv2.pt:syn,taco,scrap metal,1,0.0,0.0
+yolov8s-worldv2.pt:syn,taco,squeezable tube,2,0.571,0.5644
+yolov8s-worldv2.pt:syn,taco,straw,14,0.0198,0.0178
+yolov8s-worldv2.pt:syn,taco,styrofoam piece,8,0.0,0.0
+yolov8s-worldv2.pt:syn,taco,litter,89,0.0,0.0
+yolov8s-worldv2.pt:syn,game,missing texture,38,0.6411,0.5523
+yolov8s-worldv2.pt:syn,game,stretched polygon,50,0.1412,0.0796
+yolov8s-worldv2.pt:syn,game,corrupted pixels,50,0.0483,0.0303
+yolov8s-worldv2.pt:syn,game,flickering stripes,52,0.5178,0.4088
+yolo11n.pt:project,coco,person,106,0.7834,0.5455
+yolo11n.pt:project,coco,bicycle,4,0.0,0.0
+yolo11n.pt:project,coco,car,10,0.8153,0.5595
+yolo11n.pt:project,coco,airplane,1,1.0,1.0
+yolo11n.pt:project,coco,bus,1,1.0,1.0
+yolo11n.pt:project,coco,train,1,1.0,0.8
+yolo11n.pt:project,coco,truck,4,0.2574,0.0901
+yolo11n.pt:project,coco,boat,11,0.5199,0.3276
+yolo11n.pt:project,coco,traffic light,4,0.8515,0.5099
+yolo11n.pt:project,coco,fire hydrant,1,1.0,0.9
+yolo11n.pt:project,coco,parking meter,1,1.0,0.9
+yolo11n.pt:project,coco,bench,2,1.0,0.9
+yolo11n.pt:project,coco,bird,5,0.4059,0.3455
+yolo11n.pt:project,coco,cat,2,1.0,0.6252
+yolo11n.pt:project,coco,dog,6,0.4376,0.2205
+yolo11n.pt:project,coco,horse,4,1.0,0.8948
+yolo11n.pt:project,coco,cow,10,0.914,0.6843
+yolo11n.pt:project,coco,bear,1,1.0,0.9
+yolo11n.pt:project,coco,zebra,3,1.0,0.9
+yolo11n.pt:project,coco,backpack,3,0.1683,0.0337
+yolo11n.pt:project,coco,handbag,1,1.0,0.7
+yolo11n.pt:project,coco,tie,2,0.835,0.635
+yolo11n.pt:project,coco,frisbee,3,0.7347,0.4741
+yolo11n.pt:project,coco,skis,2,0.505,0.202
+yolo11n.pt:project,coco,snowboard,1,0.0,0.0
+yolo11n.pt:project,coco,sports ball,3,0.6634,0.598
+yolo11n.pt:project,coco,kite,4,0.8762,0.4916
+yolo11n.pt:project,coco,baseball bat,2,0.505,0.4545
+yolo11n.pt:project,coco,baseball glove,1,1.0,0.1
+yolo11n.pt:project,coco,surfboard,2,1.0,0.603
+yolo11n.pt:project,coco,tennis racket,1,1.0,0.7
+yolo11n.pt:project,coco,bottle,5,0.505,0.429
+yolo11n.pt:project,coco,wine glass,3,0.3751,0.3299
+yolo11n.pt:project,coco,cup,15,0.5367,0.3959
+yolo11n.pt:project,coco,fork,3,0.0673,0.0337
+yolo11n.pt:project,coco,knife,13,0.659,0.2393
+yolo11n.pt:project,coco,spoon,9,0.2842,0.1142
+yolo11n.pt:project,coco,bowl,7,0.3796,0.2036
+yolo11n.pt:project,coco,banana,1,1.0,1.0
+yolo11n.pt:project,coco,orange,1,0.25,0.15
+yolo11n.pt:project,coco,pizza,14,0.3622,0.24
+yolo11n.pt:project,coco,cake,1,0.2,0.08
+yolo11n.pt:project,coco,chair,16,0.195,0.1277
+yolo11n.pt:project,coco,couch,3,0.6634,0.401
+yolo11n.pt:project,coco,potted plant,4,0.9505,0.7119
+yolo11n.pt:project,coco,bed,3,0.4673,0.1945
+yolo11n.pt:project,coco,dining table,8,0.6121,0.5565
+yolo11n.pt:project,coco,toilet,1,0.5,0.5
+yolo11n.pt:project,coco,tv,1,1.0,0.9
+yolo11n.pt:project,coco,laptop,2,0.505,0.505
+yolo11n.pt:project,coco,mouse,1,1.0,0.1
+yolo11n.pt:project,coco,remote,7,0.3241,0.2566
+yolo11n.pt:project,coco,cell phone,2,0.505,0.404
+yolo11n.pt:project,coco,oven,2,1.0,0.802
+yolo11n.pt:project,coco,toaster,1,1.0,0.6
+yolo11n.pt:project,coco,sink,3,0.8653,0.6669
+yolo11n.pt:project,coco,refrigerator,3,1.0,0.8673
+yolo11n.pt:project,coco,book,30,0.1525,0.0772
+yolo11n.pt:project,coco,clock,4,0.8625,0.7057
+yolo11n.pt:project,coco,vase,2,0.505,0.505
+yolo11n.pt:project,taco,aluminium foil,3,0.0,0.0
+yolo11n.pt:project,taco,bottle,10,0.1584,0.1426
+yolo11n.pt:project,taco,bottle cap,8,0.1302,0.0911
+yolo11n.pt:project,taco,broken glass,1,0.0,0.0
+yolo11n.pt:project,taco,can,8,0.0328,0.0295
+yolo11n.pt:project,taco,carton,11,0.0129,0.0092
+yolo11n.pt:project,taco,cigarette,46,0.0,0.0
+yolo11n.pt:project,taco,cup,8,0.0644,0.0515
+yolo11n.pt:project,taco,lid,4,0.023,0.0201
+yolo11n.pt:project,taco,other plastic,11,0.0,0.0
+yolo11n.pt:project,taco,paper bag,1,0.0,0.0
+yolo11n.pt:project,taco,plastic bag & wrapper,28,0.0,0.0
+yolo11n.pt:project,taco,plastic container,1,0.0,0.0
+yolo11n.pt:project,taco,plastic utensils,1,0.0,0.0
+yolo11n.pt:project,taco,pop tab,4,0.0,0.0
+yolo11n.pt:project,taco,scrap metal,1,0.0,0.0
+yolo11n.pt:project,taco,straw,3,0.0,0.0
+yolo11n.pt:project,taco,styrofoam piece,5,0.0,0.0
+yolo11n.pt:project,taco,litter,20,0.0,0.0
+yolo11n.pt:project,game,missing texture,19,1.0,0.8572
+yolo11n.pt:project,game,stretched polygon,18,0.6191,0.4155
+yolo11n.pt:project,game,corrupted pixels,30,1.0,0.8491
+yolo11n.pt:project,game,flickering stripes,25,0.8722,0.7612

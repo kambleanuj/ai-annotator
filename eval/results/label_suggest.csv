@@ -1,0 +1,25 @@
+dataset,variant,boxes,classes,classes_with_examples,k,top1,top3
+coco,names only,284,80,51,10,0.507,0.7289
+coco,"names + examples, alpha 5",284,80,51,10,0.5211,0.743
+coco,"names + examples, alpha 10",284,80,51,10,0.5176,0.7042
+coco,"names + examples, alpha 20",284,80,51,10,0.4613,0.662
+coco,"names + examples, alpha 40",284,80,51,10,0.3627,0.5845
+coco,"names + examples, alpha 80",284,80,51,10,0.257,0.5106
+coco,examples only,284,80,51,10,0.1408,0.2711
+coco,auto per project (alpha 10),284,80,51,10,0.5176,0.7042
+taco,names only,94,28,23,10,0.2234,0.4894
+taco,"names + examples, alpha 5",94,28,23,10,0.2553,0.4894
+taco,"names + examples, alpha 10",94,28,23,10,0.2766,0.5106
+taco,"names + examples, alpha 20",94,28,23,10,0.2553,0.5
+taco,"names + examples, alpha 40",94,28,23,10,0.234,0.4894
+taco,"names + examples, alpha 80",94,28,23,10,0.2128,0.4468
+taco,examples only,94,28,23,10,0.0851,0.3511
+taco,auto per project (alpha 0),94,28,23,10,0.2234,0.4894
+game,names only,92,4,4,10,0.3804,0.7826
+game,"names + examples, alpha 5",92,4,4,10,0.4565,0.8261
+game,"names + examples, alpha 10",92,4,4,10,0.4891,0.8696
+game,"names + examples, alpha 20",92,4,4,10,0.5109,0.9022
+game,"names + examples, alpha 40",92,4,4,10,0.5978,0.9022
+game,"names + examples, alpha 80",92,4,4,10,0.6957,0.9565
+game,examples only,92,4,4,10,0.7826,0.9891
+game,auto per project (examples only),92,4,4,10,0.7826,0.9891

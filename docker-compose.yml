@@ -1,0 +1,74 @@
+# One command to run everything:  docker compose up --build
+#   App:       http://localhost:3000
+#   API docs:  http://localhost:3000/api/docs
+# Only the gateway is published to the host; it routes /api/* to the backend
+# and everything else to the frontend.
+# Every ${VAR:-default} can be overridden in a .env file (see .env.example).
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-annotator}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-annotator}
+      POSTGRES_DB: ${POSTGRES_DB:-annotator}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    # Not published to the host on purpose: only the backend needs it.
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-annotator}:${POSTGRES_PASSWORD:-annotator}@db:5432/${POSTGRES_DB:-annotator}
+      DATA_DIR: /data
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      SAM_MODEL: ${SAM_MODEL:-sam2.1_t.pt}
+      AI_DEVICE: ${AI_DEVICE:-auto}
+      TORCH_THREADS: ${TORCH_THREADS:-0}
+      SAM_CACHE_SIZE: ${SAM_CACHE_SIZE:-12}
+      DETECTOR_MODEL: ${DETECTOR_MODEL:-yolov8s-worldv2.pt}
+      DETECTOR_IMGSZ: ${DETECTOR_IMGSZ:-640}
+    volumes:
+      - media:/data/media     # uploaded images + thumbnails
+      - models:/data/models   # model weights (downloaded once, then offline)
+      - ./eval:/app/eval      # evaluation scripts; results are written back to the repo
+    depends_on:
+      db:
+        condition: service_healthy   # migrations run only once Postgres accepts connections
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  gateway:
+    image: nginx:1.30-alpine
+    restart: unless-stopped
+    volumes:
+      - ./gateway/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    ports:
+      - "${APP_PORT:-3000}:80"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/gateway-health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    depends_on:
+      frontend:
+        condition: service_healthy
+      backend:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  media:
+  models:

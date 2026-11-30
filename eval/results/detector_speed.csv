@@ -1,0 +1,5 @@
+model,load_s,set_classes_first_s,set_classes_again_s,infer_ms_median,weights_mb
+yolov8s-worldv2.pt,0.03,10.17,2.037,212.6,25.9
+yolov8m-worldv2.pt,0.07,1.77,1.715,502.3,57.2
+yoloe-11s-seg.pt,0.05,11.78,0.472,242.7,27.8
+yoloe-26s-seg.pt,0.07,5.07,0.657,252.7,31.1

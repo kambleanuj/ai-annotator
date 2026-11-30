@@ -1,0 +1,390 @@
+@import "tailwindcss";
+
+/*
+ * "Darkroom / lightbox" design system (designed in Claude Design, see docs/DESIGN.md).
+ * Images sit on a light table like prints; human annotations are solid
+ * "grease-pencil" strokes, AI suggestions are dashed ghosts until accepted.
+ *
+ * The app's components use Tailwind's slate / indigo / red / amber / emerald /
+ * sky scales. Instead of rewriting every class, those scales are mapped here to
+ * the design tokens: slate = paper + ink, indigo = the safelight accent, the
+ * rest = muted status pigments. Each token has a light and a dark value
+ * (html[data-theme]), so dark mode is designed, not inverted.
+ */
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --paper: #f1ece2;
+  --table: #e8e1d3;
+  --sheet: #faf7f1;
+  --raise: #ffffff;
+  --ink: #1c1a16;
+  --ink-2: #4f483d;
+  --ink-3: #6b6356;
+  --rule: #ddd4c4;
+  --rule-2: #c4b9a6;
+  --accent: #d23f0a;
+  --accent-ink: #ffffff;
+  --accent-text: #b0350a;
+  --accent-soft: #f7dfd2;
+  --lightbox: #f8f4ec;
+  --strip: #211e1a;
+  --strip-ink: #e6ded0;
+  --strip-ink-2: #a39a8a;
+  --ok: #2f6b45;
+  --warn: #8a5a06;
+  --err: #b3261e;
+  --scrim: rgba(28, 26, 22, 0.42);
+
+  /* scales used by the components */
+  --s50: var(--paper);
+  --s100: var(--table);
+  --s200: var(--rule);
+  --s300: var(--rule-2);
+  --s400: #a39a8a;
+  --s500: var(--ink-3);
+  --s600: var(--ink-2);
+  --s700: #3a342c;
+  --s800: var(--strip);
+  --s900: var(--ink);
+  --white: var(--raise);
+
+  --a50: #fbeee6;
+  --a100: var(--accent-soft);
+  --a200: #efc3ac;
+  --a300: #e39a77;
+  --a400: #db6a3c;
+  --a500: var(--accent);
+  --a600: var(--accent);
+  --a700: var(--accent-text);
+  --a800: #8a2a08;
+  --a900: #5e1d06;
+
+  --r50: #f8e6e3;
+  --r200: #e8b9b3;
+  --r300: #dc9890;
+  --r500: #c6483f;
+  --r600: var(--err);
+  --r700: var(--err);
+  --r800: #8c1d17;
+
+  --y50: #f6ecd6;
+  --y100: #efdfbb;
+  --y200: #e3cc9a;
+  --y300: #d6b571;
+  --y400: #c79a3d;
+  --y500: #b07d1c;
+  --y600: #9a6a0c;
+  --y700: var(--warn);
+  --y900: #5a3b04;
+
+  --g50: #e3eee6;
+  --g200: #b9d4c1;
+  --g300: #93bd9f;
+  --g500: #3f8a5a;
+  --g600: var(--ok);
+  --g700: var(--ok);
+  --g800: #24543a;
+  --g900: #1a3d2a;
+
+  --b50: #e3ebf3;
+  --b200: #b5c9de;
+  --b500: #2f68a6;
+  --b800: #1d4572;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #151412;
+  --table: #0e0d0c;
+  --sheet: #1c1a17;
+  --raise: #24211d;
+  --ink: #f2ede4;
+  --ink-2: #c4bbac;
+  --ink-3: #9a9182;
+  --rule: #2c2924;
+  --rule-2: #423d35;
+  --accent: #ff5b1f;
+  --accent-ink: #160904;
+  --accent-text: #ff7a45;
+  --accent-soft: #3a1c0f;
+  --lightbox: #090908;
+  --strip: #0b0a09;
+  --strip-ink: #d9d0c0;
+  --strip-ink-2: #8f8676;
+  --ok: #6fbf8a;
+  --warn: #e0a33a;
+  --err: #ff6b5e;
+  --scrim: rgba(0, 0, 0, 0.62);
+
+  --s50: var(--paper);
+  --s100: var(--raise);
+  --s200: var(--rule);
+  --s300: var(--rule-2);
+  --s400: #6f675a;
+  --s500: var(--ink-3);
+  --s600: var(--ink-2);
+  --s700: #d9d0c0;
+  --s800: var(--strip);
+  --s900: var(--ink);
+  --white: var(--sheet);
+
+  --a50: #2a160d;
+  --a100: var(--accent-soft);
+  --a200: #5a2a14;
+  --a300: #8a3d1a;
+  --a400: #d9521f;
+  --a500: var(--accent);
+  --a600: var(--accent);
+  --a700: var(--accent-text);
+  --a800: #ff9a70;
+  --a900: #ffc2a6;
+
+  --r50: #2e1513;
+  --r200: #5a2621;
+  --r300: #7a322b;
+  --r500: #e0554a;
+  --r600: #e0554a;
+  --r700: var(--err);
+  --r800: #ff9b91;
+
+  --y50: #2b2010;
+  --y100: #3a2b12;
+  --y200: #574119;
+  --y300: #7a5b20;
+  --y400: #b07d1c;
+  --y500: #c99030;
+  --y600: #b07d1c;
+  --y700: var(--warn);
+  --y900: #f3d79e;
+
+  --g50: #13241a;
+  --g200: #24402e;
+  --g300: #2f5a3e;
+  --g500: #4f9e6b;
+  --g600: #3f8a5a;
+  --g700: var(--ok);
+  --g800: #9fd6b0;
+  --g900: #c4e8cf;
+
+  --b50: #121d29;
+  --b200: #23384f;
+  --b500: #5ba3d0;
+  --b800: #a8cdea;
+}
+
+@theme inline {
+  --font-sans: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-white: var(--white);
+  --color-paper: var(--paper);
+  --color-table: var(--table);
+  --color-sheet: var(--sheet);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-rule: var(--rule);
+  --color-rule-2: var(--rule-2);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-text: var(--accent-text);
+  --color-accent-soft: var(--accent-soft);
+  --color-lightbox: var(--lightbox);
+  --color-strip: var(--strip);
+  --color-strip-ink: var(--strip-ink);
+  --color-strip-ink-2: var(--strip-ink-2);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-err: var(--err);
+  --color-scrim: var(--scrim);
+
+  --color-slate-50: var(--s50);
+  --color-slate-100: var(--s100);
+  --color-slate-200: var(--s200);
+  --color-slate-300: var(--s300);
+  --color-slate-400: var(--s400);
+  --color-slate-500: var(--s500);
+  --color-slate-600: var(--s600);
+  --color-slate-700: var(--s700);
+  --color-slate-800: var(--s800);
+  --color-slate-900: var(--s900);
+
+  --color-indigo-50: var(--a50);
+  --color-indigo-100: var(--a100);
+  --color-indigo-200: var(--a200);
+  --color-indigo-300: var(--a300);
+  --color-indigo-400: var(--a400);
+  --color-indigo-500: var(--a500);
+  --color-indigo-600: var(--a600);
+  --color-indigo-700: var(--a700);
+  --color-indigo-800: var(--a800);
+  --color-indigo-900: var(--a900);
+
+  --color-red-50: var(--r50);
+  --color-red-200: var(--r200);
+  --color-red-300: var(--r300);
+  --color-red-500: var(--r500);
+  --color-red-600: var(--r600);
+  --color-red-700: var(--r700);
+  --color-red-800: var(--r800);
+
+  --color-amber-50: var(--y50);
+  --color-amber-100: var(--y100);
+  --color-amber-200: var(--y200);
+  --color-amber-300: var(--y300);
+  --color-amber-400: var(--y400);
+  --color-amber-500: var(--y500);
+  --color-amber-600: var(--y600);
+  --color-amber-700: var(--y700);
+  --color-amber-900: var(--y900);
+
+  --color-emerald-50: var(--g50);
+  --color-emerald-200: var(--g200);
+  --color-emerald-300: var(--g300);
+  --color-emerald-500: var(--g500);
+  --color-emerald-600: var(--g600);
+  --color-emerald-700: var(--g700);
+  --color-emerald-800: var(--g800);
+  --color-emerald-900: var(--g900);
+
+  --color-sky-50: var(--b50);
+  --color-sky-200: var(--b200);
+  --color-sky-500: var(--b500);
+  --color-sky-800: var(--b800);
+
+  --radius-sm: 3px;
+  --radius: 4px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+/* Film-strip sprocket holes along the top and bottom edge of a dark strip. */
+.sprockets {
+  background-color: var(--strip);
+  background-image:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.13) 0 6px, transparent 6px 13px),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.13) 0 6px, transparent 6px 13px);
+  background-size: 100% 3px, 100% 3px;
+  background-position: 0 4px, 0 calc(100% - 4px);
+  background-repeat: no-repeat;
+}
+
+/* Registration corners (crop marks) around a frame or drop zone. */
+.crop-marks {
+  position: relative;
+}
+.crop-marks::before,
+.crop-marks::after {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+}
+.crop-marks::before {
+  left: -1px;
+  top: -1px;
+  border-left: 2px solid var(--ink);
+  border-top: 2px solid var(--ink);
+}
+.crop-marks::after {
+  right: -1px;
+  bottom: -1px;
+  border-right: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+}
+
+/* Keyboard shortcut keycap. */
+.kbd {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  padding: 0 5px;
+  line-height: 17px;
+  opacity: 0.8;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* A frame "develops" from negative to positive when it is marked done. */
+@keyframes develop {
+  from {
+    filter: invert(1) sepia(0.55) saturate(1.2) hue-rotate(-15deg) brightness(0.7);
+  }
+  to {
+    filter: none;
+  }
+}
+@keyframes sweep {
+  0% {
+    transform: translateX(-60%);
+  }
+  100% {
+    transform: translateX(260%);
+  }
+}
+.animate-rise {
+  animation: rise 200ms ease-out;
+}
+.animate-develop {
+  animation: develop 600ms ease-out;
+}
+/* A light sweep while the AI works (instead of a spinner wall). */
+.ai-sweep {
+  position: relative;
+  overflow: hidden;
+}
+.ai-sweep::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent) 18%, transparent), transparent);
+  animation: sweep 1.4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+[data-motion="paused"] *,
+[data-motion="paused"] *::before,
+[data-motion="paused"] *::after {
+  animation-play-state: paused !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}

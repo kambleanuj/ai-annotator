@@ -1,0 +1,7 @@
+{
+  "_note": "Synonyms a user would plausibly type for each label (written once, before seeing any results). Used only by the ':syn' evaluation variant.",
+  "missing texture": ["pink and black checkerboard", "magenta checkered pattern"],
+  "stretched polygon": ["long spike", "stretched triangle"],
+  "corrupted pixels": ["colorful noise block", "pixel garbage"],
+  "flickering stripes": ["striped pattern", "colored stripes"]
+}
