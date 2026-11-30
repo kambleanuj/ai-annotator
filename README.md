@@ -9,6 +9,10 @@ Course project for *AI Vision* (Prof. Dr.-Ing. Binh Vu), SRH University Heidelbe
 Built from scratch: no code or UI from existing annotation tools is used. All models and datasets are cited in
 [docs/REFERENCES.md](docs/REFERENCES.md).
 
+Author: Anuj Milind Kamble (100006864)
+
+Exported annotated dataset: [dataset-coco.zip](dataset-coco.zip) (8 images, 14 annotations, COCO format, made with this tool)
+
 ## Features
 
 **Annotating**
